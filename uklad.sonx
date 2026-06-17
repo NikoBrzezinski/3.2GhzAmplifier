@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SonnetProject Version="20" Type="GEO" xmlns="https://www.sonnetsoftware.com/schema/project" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.sonnetsoftware.com/schema/project https://www.sonnetsoftware.com/schema/project/sonnet_project_file-1.0.xsd">
+    <GlobalTemperature Tnom="25.000"/>
+    <Header>
+        <Created Program="xgeom" Version="19.52.2025">
+            <Date>05/07/2026 09:38:04</Date>
+        </Created>
+        <Modified Program="sonnet" Version="19.52.2025">
+            <License>wroclawuniv2.1.80988</License>
+            <Date>05/14/2026 17:38:04</Date>
+            <Change Importance="MEDIUM">
+                <Date>05/14/2026 17:38:04</Date>
+            </Change>
+            <Change Importance="HIGH">
+                <Date>05/14/2026 17:38:04</Date>
+            </Change>
+        </Modified>
+    </Header>
+    <Units>
+        <Angle>DEG</Angle>
+        <Capacitance>PF</Capacitance>
+        <Conductance>/OH</Conductance>
+        <Conductivity>SM</Conductivity>
+        <Frequency>GHZ</Frequency>
+        <Inductance>NH</Inductance>
+        <Length>MM</Length>
+        <Roughness>UM</Roughness>
+        <Resistance>OH</Resistance>
+        <Resistivity>OHCM</Resistivity>
+        <SheetRes>OHSQ</SheetRes>
+    </Units>
+    <Control>
+        <SweepType>VARSWP</SweepType>
+        <DeEmbed On="TRUE"/>
+        <Precision>DOUBLE</Precision>
+        <SpeedControl>MAX_ACCURACY</SpeedControl>
+        <ABSCacheLevel>MULTI_SWEEP</ABSCacheLevel>
+    </Control>
+    <Geometry YDirection="Negative">
+        <Dielectric MacroID="dielectricA" Name="Air" LossType="CONDUCTIVITY" Anisotropic="FALSE">
+            <FrequencyModel ModelType="None" RefFreq="0.0" ValidRef="FALSE"/>
+            <Conductivity Value="0.0"/>
+            <Eps Value="1.0"/>
+            <Tan Value="0.0"/>
+            <MuRel Value="1.0"/>
+            <MagLossTan Value="0.0"/>
+        </Dielectric>
+        <Dielectric MacroID="dielectricB" Name="Substrate" LossType="CONDUCTIVITY" Anisotropic="FALSE">
+            <FrequencyModel ModelType="None" RefFreq="0.0" ValidRef="FALSE"/>
+            <Conductivity Value="0.0"/>
+            <Eps Value="1.0"/>
+            <Tan Value="0.0"/>
+            <MuRel Value="1.0"/>
+            <MagLossTan Value="0.0"/>
+        </Dielectric>
+        <Dielectric MacroID="dielectricD" Name="RO4003C Lam 8.0" LossType="CONDUCTIVITY" Anisotropic="TRUE">
+            <Description>
+                <Line>Rogers Laminate, RO4003C, 0.008 inch Thickness</Line>
+                <Line>Source: Rogers file MWI_2024_matlib_rev1.csv dated September-06-2023</Line>
+            </Description>
+            <FrequencyModel ModelType="None" RefFreq="0.0" ValidRef="FALSE"/>
+            <Conductivity>
+                <X Value="0.0"/>
+                <Y Value="0.0"/>
+                <Z Value="0.0"/>
+            </Conductivity>
+            <Eps>
+                <X Value="3.7"/>
+                <Y Value="3.7"/>
+                <Z Value="3.55"/>
+            </Eps>
+            <Tan>
+                <X ValueMultiplier="1.0">
+                    <Table>5.0e9,0.0025 1.0e10,0.0027 2.0e10,0.003 3.0e10,0.0033 4.0e10,0.0037</Table>
+                    <Table>5.0e10,0.0041 6.0e10,0.0044 7.0e10,0.0047 8.0e10,0.005</Table>
+                </X>
+                <Y ValueMultiplier="1.0">
+                    <Table>5.0e9,0.0025 1.0e10,0.0027 2.0e10,0.003 3.0e10,0.0033 4.0e10,0.0037</Table>
+                    <Table>5.0e10,0.0041 6.0e10,0.0044 7.0e10,0.0047 8.0e10,0.005</Table>
+                </Y>
+                <Z ValueMultiplier="1.0">
+                    <Table>5.0e9,0.0025 1.0e10,0.0027 2.0e10,0.003 3.0e10,0.0033 4.0e10,0.0037</Table>
+                    <Table>5.0e10,0.0041 6.0e10,0.0044 7.0e10,0.0047 8.0e10,0.005</Table>
+                </Z>
+            </Tan>
+            <MuRel>
+                <X Value="1.0"/>
+                <Y Value="1.0"/>
+                <Z Value="1.0"/>
+            </MuRel>
+            <MagLossTan>
+                <X Value="0.0"/>
+                <Y Value="0.0"/>
+                <Z Value="0.0"/>
+            </MagLossTan>
+        </Dielectric>
+        <Conductor MacroID="conductorA" Name="Perfect Conductor" Conductivity="INF" LossType="CONDUCTIVITY"/>
+        <Conductor MacroID="conductorC" Name="Copper (pure)" Conductivity="5.96e7" Description="Pure element at 20 °C, Reference: CRC Handbook of Chemistry and Physics, 97th Edition" LossType="CONDUCTIVITY">
+            <Description>
+                <Line>Pure element at 20 °C, Reference: CRC Handbook of Chemistry and Physics, 97th Edition</Line>
+            </Description>
+        </Conductor>
+        <Box>
+            <BoxCover MacroID="top_cover" Type="TOP" MaterialType="FREE_SPACE" Roughness="0.0" Thickness="0.0"/>
+            <BoxCover MacroID="bot_cover" Type="BOTTOM" MaterialName="Copper (pure)" MaterialType="MATERIAL" Roughness="0.0" Thickness="0.035"/>
+            <Size X="50.8" Y="34.9" Z="10.8"/>
+            <NumCells X="1016" Y="698"/>
+            <LocalOrigin X="0" Y="34.9"/>
+            <Symmetry On="FALSE"/>
+            <RefPlane Type="LINKED" Side="LEFT">
+                <Reference Type="POLY" Id="27">
+                    <Index Vertex="1"/>
+                </Reference>
+            </RefPlane>
+        </Box>
+        <Level MacroID="diel_layerA" MaterialName="Air" Number="0">
+            <DielectricMaterialModel Thickness="10.0"/>
+            <Objects>
+                <PlanarTechLayer MacroID="planarTLA" Name="Planar1" MaterialName="Perfect Conductor">
+                    <ColorPattern Color="#b03060" Pattern="updiag"/>
+                    <PlanarMaterialModel CurrentRatio="0.5" ModelType="THIN_METAL" Thickness="0.0"/>
+                    <RoughnessModel RoughnessOn="FALSE"/>
+                    <PlanarMeshing EnableMesh="TRUE" FillType="RECTANGULAR"/>
+                    <SubsectionMeshing XMin="1" XMax="100" YMin="1" YMax="100" EdgeMeshed="TRUE" DiagonalEdges="FALSE" AnisotropicType="X_AND_Y"/>
+                    <GLGMeshing GLG="FALSE"/>
+                </PlanarTechLayer>
+                <PlanarTechLayer MacroID="planarTLB" Name="Planar2" MaterialName="Copper (pure)">
+                    <ColorPattern Color="#32cd32" Pattern="dwndiag"/>
+                    <PlanarMaterialModel CurrentRatio="0.5" ModelType="THIN_METAL" Thickness="0.035"/>
+                    <RoughnessModel RoughnessOn="FALSE"/>
+                    <PlanarMeshing EnableMesh="TRUE" FillType="RECTANGULAR"/>
+                    <SubsectionMeshing XMin="1" XMax="100" YMin="1" YMax="100" EdgeMeshed="TRUE" DiagonalEdges="FALSE" AnisotropicType="X_AND_Y"/>
+                    <GLGMeshing GLG="FALSE"/>
+                    <Objects>
+                        <PlanarPolygon MacroID="polygonF" Id="27">
+                            <Points>(0,12.75) (16.8,12.75) (16.8,14.5) (0,14.5)</Points>
+                            <Objects>
+                                <Port MacroID="portC" Number="1" Vertex="3">
+                                    <Type Type="BOX"/>
+                                    <Impedance Resistance="50" Reactance="0" Inductance="0" Capacitance="0"/>
+                                    <Center>(0,13.625)</Center>
+                                </Port>
+                            </Objects>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonG" Id="32">
+                            <Points>(39.95,9.65) (50.8,9.65) (50.8,11.4) (39.95,11.4)</Points>
+                            <Objects>
+                                <Port MacroID="portE" Number="2" Vertex="1">
+                                    <Type Type="BOX"/>
+                                    <Impedance Resistance="50" Reactance="0" Inductance="0" Capacitance="0"/>
+                                    <Center>(50.8,10.525)</Center>
+                                </Port>
+                            </Objects>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonJ" Id="43">
+                            <Points>(37.1,12.35) (38.3,12.35) (38.3,13.35) (37.1,13.35)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonK" Id="44">
+                            <Points>(34.8,12.35) (36.1,12.35) (36.1,13.35) (34.8,13.35)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonL" Id="45">
+                            <Points>(34.85,10.1) (36.1,10.1) (36.1,11.1) (34.85,11.1)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonH" Id="37">
+                            <Points>(37.1,10.1) (38.25,10.1) (38.25,11.1) (37.1,11.1)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonS" Id="55">
+                            <Points>(39.05,12.35) (40.05,12.35) (40.05,13.35) (39.05,13.35)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonAB" Id="64">
+                            <Points>(40.05,12.35) (40.95,12.35) (40.95,13.35) (40.05,13.35)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonT" Id="30">
+                            <Points>(33.2,10.1) (34.1,10.1) (34.1,11.1) (33.2,11.1)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonU" Id="31">
+                            <Points>(32.2,10.1) (33.2,10.1) (33.2,11.1) (32.2,11.1)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonZ" Id="36">
+                            <Points>(34.1,12.35) (34.8,12.35) (34.8,13.35) (34.1,13.35)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonW" Id="46">
+                            <Points>(34,12.35) (34.1,12.35) (34.1,13.35) (34,13.35)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonAG" Id="68">
+                            <Points>(16.8,12.1) (29.2,12.1) (29.2,15.25) (16.8,15.25)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonAI" Id="71">
+                            <Points>(33.05,16.5) (34,16.5) (34,23.6) (33.05,23.6)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonAK" Id="74">
+                            <Points>(39.1,10.1) (39.95,10.1) (39.95,11.1) (39.1,11.1)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonAE" Id="66">
+                            <Points>(34,13.3) (34,12.35) (33,12.35) (33,13.3) (33,16.5)</Points>
+                            <Points>(34,16.5)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonAL" Id="67">
+                            <Points>(33,12.3) (31.3,12.3) (31.3,10.9) (29.2,10.9) (29.2,12.3)</Points>
+                            <Points>(29.2,16.5) (33,16.5)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonAM" Id="83">
+                            <Points>(34.1,10.1) (34.85,10.1) (34.85,11.1) (34.1,11.1)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonAO" Id="85">
+                            <Points>(38.3,12.35) (39.05,12.35) (39.05,13.35) (38.3,13.35)</Points>
+                        </PlanarPolygon>
+                        <PlanarPolygon MacroID="polygonAP" Id="86">
+                            <Points>(38.25,10.1) (39.1,10.1) (39.1,11.1) (38.25,11.1)</Points>
+                        </PlanarPolygon>
+                    </Objects>
+                </PlanarTechLayer>
+                <Component MacroID="componentC" Type="DATAFILE" Name="COMP1" Id="105">
+                    <File>../../Downloads/Tranzystory/tranzystory AVAGO/ATF541M4/f541m43a.s2p</File>
+                    <LabelPos>(36.6,11.35)</LabelPos>
+                    <SymbolBox>(36.25,11.45,37,12.2)</SymbolBox>
+                    <ShowPhysical On="FALSE"/>
+                    <GndRef>EDGE</GndRef>
+                    <RefPlane Type="FIXED" Side="RIGHT" RefLength="1.5"/>
+                    <RefPlane Type="FIXED" Side="LEFT" RefLength="1.8"/>
+                    <Pin MacroID="portK" Type="COMPONENT" Number="1" PortNum="3" LevelNum="0" Orientation="LEFT">
+                        <TerminalWidth Type="FEED"/>
+                        <GndRef Type="EDGE"/>
+                        <Center>(36.1,12.85)</Center>
+                    </Pin>
+                    <Pin MacroID="portL" Type="COMPONENT" Number="2" PortNum="4" LevelNum="0" Orientation="RIGHT">
+                        <TerminalWidth Type="FEED"/>
+                        <GndRef Type="EDGE"/>
+                        <Center>(37.1,10.6)</Center>
+                    </Pin>
+                    <Pin MacroID="portM" Type="COMPONENT" Number="0" PortNum="5" LevelNum="0" Orientation="LEFT">
+                        <TerminalWidth Type="FEED"/>
+                        <GndRef Type="EDGE"/>
+                        <Center>(36.1,10.6)</Center>
+                    </Pin>
+                    <Pin MacroID="portN" Type="COMPONENT" Number="0" PortNum="6" LevelNum="0" Orientation="RIGHT">
+                        <TerminalWidth Type="FEED"/>
+                        <GndRef Type="EDGE"/>
+                        <Center>(37.1,12.85)</Center>
+                    </Pin>
+                </Component>
+            </Objects>
+        </Level>
+        <Level MacroID="diel_layerB" MaterialName="RO4003C Lam 8.0" Number="1">
+            <DielectricMaterialModel Thickness="0.8"/>
+        </Level>
+        <ViaTechLayer MacroID="viaTLA" Name="Via1" MaterialName="Copper (pure)">
+            <ColorPattern Color="#32cd32" Pattern="dwndiag"/>
+            <ViaMaterialModel ModelType="VOLUME" Solid="TRUE"/>
+            <ViaMeshing AutoHeight="FALSE" EnableMesh="TRUE" FillType="RING" HasPads="FALSE"/>
+            <GLGMeshing GLG="FALSE"/>
+            <ViaLevels FromLevel="0" FromType="LEVEL" ToType="BOTTOM"/>
+            <Objects>
+                <ViaPolygon MacroID="polygonAA" Id="63">
+                    <Points>(40.85,12.88499546) (40.8378462,12.95392308) (40.81390789,13.01969304) (40.77891243,13.08030696) (40.73392313,13.13392313)</Points>
+                    <Points>(40.68030696,13.17891243) (40.61969304,13.21390789) (40.55392308,13.2378462) (40.48499547,13.25) (40.41500453,13.25)</Points>
+                    <Points>(40.34607692,13.2378462) (40.28030696,13.21390789) (40.21969304,13.17891243) (40.16607687,13.13392313) (40.12108757,13.08030696)</Points>
+                    <Points>(40.08609211,13.01969304) (40.0621538,12.95392308) (40.05,12.88499546) (40.05,12.81500453) (40.0621538,12.74607692)</Points>
+                    <Points>(40.08609211,12.68030696) (40.12108757,12.61969304) (40.16607687,12.56607687) (40.21969304,12.52108757) (40.28030696,12.48609211)</Points>
+                    <Points>(40.34607692,12.4621538) (40.41500453,12.45) (40.48499547,12.45) (40.55392308,12.4621538) (40.61969304,12.48609211)</Points>
+                    <Points>(40.68030696,12.52108757) (40.73392313,12.56607687) (40.77891243,12.61969304) (40.81390789,12.68030696) (40.8378462,12.74607692)</Points>
+                    <Points>(40.85,12.81500453)</Points>
+                </ViaPolygon>
+                <ViaPolygon MacroID="polygonAH" Id="79">
+                    <Points>(40.07108757,12.9046885) (40.05893377,12.97361611) (40.03499546,13.03938608) (40,13.1) (39.9550107,13.15361616)</Points>
+                    <Points>(39.90139453,13.19860547) (39.84078061,13.23360093) (39.77501065,13.25753924) (39.70608304,13.26969304) (39.6360921,13.26969304)</Points>
+                    <Points>(39.56716449,13.25753924) (39.50139453,13.23360093) (39.44078061,13.19860547) (39.38716444,13.15361616) (39.34217514,13.1)</Points>
+                    <Points>(39.30717968,13.03938608) (39.28324137,12.97361611) (39.27108757,12.9046885) (39.27108757,12.83469757) (39.28324137,12.76576996)</Points>
+                    <Points>(39.30717968,12.7) (39.34217514,12.63938608) (39.38716444,12.58576991) (39.44078061,12.54078061) (39.50139453,12.50578514)</Points>
+                    <Points>(39.56716449,12.48184684) (39.6360921,12.46969304) (39.70608304,12.46969304) (39.77501065,12.48184684) (39.84078061,12.50578514)</Points>
+                    <Points>(39.90139453,12.54078061) (39.9550107,12.58576991) (40,12.63938608) (40.03499546,12.7) (40.05893377,12.76576996)</Points>
+                    <Points>(40.07108757,12.83469757)</Points>
+                </ViaPolygon>
+                <ViaPolygon MacroID="polygonV" Id="33">
+                    <Points>(33.87891243,10.63030696) (33.86675863,10.69923458) (33.84282032,10.76500454) (33.80782486,10.82561846) (33.76283556,10.87923463)</Points>
+                    <Points>(33.70921939,10.92422393) (33.64860547,10.95921939) (33.58283551,10.9831577) (33.5139079,10.9953115) (33.44391696,10.9953115)</Points>
+                    <Points>(33.37498935,10.9831577) (33.30921939,10.95921939) (33.24860547,10.92422393) (33.1949893,10.87923463) (33.15,10.82561846)</Points>
+                    <Points>(33.11500454,10.76500454) (33.09106623,10.69923458) (33.07891243,10.63030696) (33.07891243,10.56031603) (33.09106623,10.49138842)</Points>
+                    <Points>(33.11500454,10.42561846) (33.15,10.36500454) (33.1949893,10.31138837) (33.24860547,10.26639907) (33.30921939,10.23140361)</Points>
+                    <Points>(33.37498935,10.2074653) (33.44391696,10.1953115) (33.5139079,10.1953115) (33.58283551,10.2074653) (33.64860547,10.23140361)</Points>
+                    <Points>(33.70921939,10.26639907) (33.76283556,10.31138837) (33.80782486,10.36500454) (33.84282032,10.42561846) (33.86675863,10.49138842)</Points>
+                    <Points>(33.87891243,10.56031603)</Points>
+                </ViaPolygon>
+                <ViaPolygon MacroID="polygonY" Id="34">
+                    <Points>(33.1,10.65) (33.0878462,10.71892761) (33.06390789,10.78469758) (33.02891243,10.8453115) (32.98392313,10.89892766)</Points>
+                    <Points>(32.93030696,10.94391697) (32.86969304,10.97891243) (32.80392308,11.00285074) (32.73499547,11.01500454) (32.66500453,11.01500454)</Points>
+                    <Points>(32.59607692,11.00285074) (32.53030696,10.97891243) (32.46969304,10.94391697) (32.41607687,10.89892766) (32.37108757,10.8453115)</Points>
+                    <Points>(32.33609211,10.78469758) (32.3121538,10.71892761) (32.3,10.65) (32.3,10.58000907) (32.3121538,10.51108146)</Points>
+                    <Points>(32.33609211,10.4453115) (32.37108757,10.38469758) (32.41607687,10.33108141) (32.46969304,10.28609211) (32.53030696,10.25109664)</Points>
+                    <Points>(32.59607692,10.22715834) (32.66500453,10.21500454) (32.73499547,10.21500454) (32.80392308,10.22715834) (32.86969304,10.25109664)</Points>
+                    <Points>(32.93030696,10.28609211) (32.98392313,10.33108141) (33.02891243,10.38469758) (33.06390789,10.4453115) (33.0878462,10.51108146)</Points>
+                    <Points>(33.1,10.58000907)</Points>
+                </ViaPolygon>
+            </Objects>
+        </ViaTechLayer>
+        <Dimension Type="STANDARD" Direction="YDIR" Sign="-1" Scale="NORMAL">
+            <Position>(0.939192706,-1.052124457)</Position>
+            <Reference Type="POLY" Point="1" Id="27">
+                <Index Vertex="3"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="27">
+                <Index Vertex="0"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="YDIR" Sign="-1" Scale="NORMAL">
+            <Position>(3.039192706,-1.102124457)</Position>
+            <Reference Type="POLY" Point="1" Id="32">
+                <Index Vertex="3"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="32">
+                <Index Vertex="0"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="YDIR" Sign="-1" Scale="NORMAL">
+            <Position>(-1.12684583,-0.1489956084)</Position>
+            <Reference Type="POLY" Point="1" Id="66">
+                <Index Vertex="4"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="67">
+                <Index Vertex="0"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="XDIR" Sign="1" Scale="NORMAL">
+            <Position>(0.8497004274,-0.3813260042)</Position>
+            <Reference Type="POLY" Point="1" Id="67">
+                <Index Vertex="4"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="67">
+                <Index Vertex="0"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="XDIR" Sign="1" Scale="NORMAL">
+            <Position>(0.8374724882,-0.5036224963)</Position>
+            <Reference Type="POLY" Point="1" Id="37">
+                <Index Vertex="0"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="37">
+                <Index Vertex="1"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="XDIR" Sign="1" Scale="NORMAL">
+            <Position>(12.8225412,-2.256927647)</Position>
+            <Reference Type="POLY" Point="1" Id="32">
+                <Index Vertex="0"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="32">
+                <Index Vertex="1"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="XDIR" Sign="1" Scale="NORMAL">
+            <Position>(1.023613319,-0.2542685087)</Position>
+            <Reference Type="POLY" Point="1" Id="36">
+                <Index Vertex="0"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="36">
+                <Index Vertex="1"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="XDIR" Sign="1" Scale="NORMAL">
+            <Position>(1.023613319,-0.2542685087)</Position>
+            <Reference Type="POLY" Point="1" Id="46">
+                <Index Vertex="0"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="46">
+                <Index Vertex="1"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="XDIR" Sign="1" Scale="NORMAL">
+            <Position>(0.8497004274,-0.5813260042)</Position>
+            <Reference Type="POLY" Point="1" Id="68">
+                <Index Vertex="0"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="68">
+                <Index Vertex="1"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="YDIR" Sign="-1" Scale="NORMAL">
+            <Position>(-10.87684583,-0.8489956084)</Position>
+            <Reference Type="POLY" Point="1" Id="68">
+                <Index Vertex="2"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="68">
+                <Index Vertex="1"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="XDIR" Sign="1" Scale="NORMAL">
+            <Position>(1.023613319,-0.2542685087)</Position>
+            <Reference Type="POLY" Point="1" Id="74">
+                <Index Vertex="0"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="74">
+                <Index Vertex="1"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="YDIR" Sign="1" Scale="NORMAL">
+            <Position>(-0.1994512534,0.463661389)</Position>
+            <Reference Type="POLY" Point="1" Id="46">
+                <Index Vertex="0"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="46">
+                <Index Vertex="3"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="YDIR" Sign="-1" Scale="NORMAL">
+            <Position>(-0.3785325104,-0.89615808)</Position>
+            <Reference Type="POLY" Point="1" Id="31">
+                <Index Vertex="3"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="31">
+                <Index Vertex="0"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="XDIR" Sign="1" Scale="NORMAL">
+            <Position>(0.183828073,-0.8182556953)</Position>
+            <Reference Type="POLY" Point="1" Id="33">
+                <Index Vertex="0"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="30">
+                <Index Vertex="1"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="XDIR" Sign="1" Scale="NORMAL">
+            <Position>(0.5873685371,-0.8321871081)</Position>
+            <Reference Type="POLY" Point="1" Id="34">
+                <Index Vertex="17"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="33">
+                <Index Vertex="17"/>
+            </Reference>
+        </Dimension>
+        <Dimension Type="STANDARD" Direction="XDIR" Sign="-1" Scale="NORMAL">
+            <Position>(-0.06013970327,-0.6356005176)</Position>
+            <Reference Type="POLY" Point="1" Id="34">
+                <Index Vertex="17"/>
+            </Reference>
+            <Reference Type="POLY" Point="2" Id="31">
+                <Index Vertex="3"/>
+            </Reference>
+        </Dimension>
+    </Geometry>
+    <Sweeps SweepVariables="FALSE">
+        <Set MacroID="sweepsetA" On="TRUE">
+            <Frequencies>
+                <Sweep MacroID="freq_sweepA" Type="ABS_ENTRY" On="TRUE" Adaptive="TRUE" Start="1" Stop="5" Target="300"/>
+            </Frequencies>
+        </Set>
+    </Sweeps>
+    <OutputFiles Folder="."/>
+    <Options3D>
+        <Global Multiplier="1"/>
+        <All Entries="2" Value="1"/>
+    </Options3D>
+</SonnetProject>

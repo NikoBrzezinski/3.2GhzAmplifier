@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graph_file Version="15" Type="GRAPH" xmlns="https://www.sonnetsoftware.com/schema/graph" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://www.sonnetsoftware.com/schema/graph https://www.sonnetsoftware.com/schema/graph/graph_file-1.0.xsd">
+    <Window ClassName="SGraphWin" DocID="1732469717664" ShellIndex="0" TabIndex="4" ActiveView="true">
+        <geometry>01d9d0cb0003000000000000000000000000077b000003c400000000000000000000077b000003c40000000000000000078000000000000000000000077b000003c4</geometry>
+        <state>000000ff00000000fd0000000100000000000000c200000378fc0200000003fb0000000c004c006500670065006e006401000000310000014a0000005d00fffffffb00000018005400650072006d0069006e006100740069006f006e0073010000017f000000dc0000005d00fffffffb0000000e00530065007300730069006f006e010000025f0000014a0000005d00ffffff000006b60000037800000004000000040000000800000008fc0000000100000002000000040000001600460069006c00650054006f006f006c0042006100720100000000ffffffff00000000000000000000001600560069006500770054006f006f006c0042006100720100000098ffffffff000000000000000000000018004700720061007000680054006f006f006c004200610072010000016fffffffff00000000000000000000001a004c00610075006e006300680054006f006f006c00420061007201000002b3000002ac0000000000000000</state>
+        <Guts>
+            <graph_info version="15" tab_label="Graph1">
+                <terminations>R 50.00000</terminations>
+                <source_files>
+                    <source id="0">
+                        <file>Dziala_Uklad5tran.sonx</file>
+                    </source>
+                </source_files>
+                <plot type="SGraphWin" plotover="0" graph_title="Dziala_Uklad5tran">
+                    <graph_properties show_grid="1" show_symbols="1" grid_weight="1" axis_weight="1"/>
+                    <graph_units>
+                        <length unit="mm"/>
+                        <resistance unit="Ohms"/>
+                        <inductance unit="nH"/>
+                        <capacitance unit="pF"/>
+                        <frequency unit="GHz"/>
+                        <conductivity unit="S/m"/>
+                        <resistivity unit="Ohm-cm"/>
+                        <sheet_resistance unit="Ohms/sq"/>
+                    </graph_units>
+                    <axes>
+                        <x_axis min="2.0" max="5.0" autoscale="1" enabled="1" interval="1" tick_labels="1" log="0" custom="0">
+                            <title>Frequency (GHz)</title>
+                        </x_axis>
+                        <y_axis_left min="-40.0" max="20.0" autoscale="1" enabled="1" interval="10" tick_labels="1" log="0" custom="0">
+                            <title>Magnitude (dB)</title>
+                        </y_axis_left>
+                        <y_axis_right min="-400.0" max="1400.0" autoscale="1" enabled="0" interval="200" tick_labels="1" log="0" custom="0">
+                            <title></title>
+                        </y_axis_right>
+                    </axes>
+                    <curves>
+                        <curve id="7" measurement_name="S-Parameters" measurement_id="0" plotover="0">
+                            <Axis name="Axis" value="0"/>
+                            <Format name="Format" value="0"/>
+                            <Data_Source name="Data Source">
+                                <File name="File" value="0"/>
+                                <De-embedded name="De-embedded" value="0"/>
+                            </Data_Source>
+                            <Ports name="Ports">
+                                <To_Port name="To Port" value="1"/>
+                                <From_Port name="From Port" value="1"/>
+                            </Ports>
+                            <Style name="Style">
+                                <Color name="Color" value="#d50000"/>
+                                <Symbol name="Symbol" value="0"/>
+                                <Line_Style name="Line Style" value="1"/>
+                                <Line_Width name="Line Width" value="2"/>
+                            </Style>
+                        </curve>
+                        <curvegroup name="Group 1">
+                            <curve id="9" measurement_name="S-Parameters" measurement_id="0" plotover="0">
+                                <Axis name="Axis" value="0"/>
+                                <Format name="Format" value="0"/>
+                                <Data_Source name="Data Source">
+                                    <File name="File" value="0"/>
+                                    <De-embedded name="De-embedded" value="0"/>
+                                </Data_Source>
+                                <Ports name="Ports">
+                                    <To_Port name="To Port" value="2"/>
+                                    <From_Port name="From Port" value="1"/>
+                                </Ports>
+                                <Style name="Style">
+                                    <Color name="Color" value="#000075"/>
+                                    <Symbol name="Symbol" value="0"/>
+                                    <Line_Style name="Line Style" value="1"/>
+                                    <Line_Width name="Line Width" value="2"/>
+                                </Style>
+                            </curve>
+                        </curvegroup>
+                        <curve id="11" measurement_name="S-Parameters" measurement_id="0" plotover="0">
+                            <Axis name="Axis" value="0"/>
+                            <Format name="Format" value="0"/>
+                            <Data_Source name="Data Source">
+                                <File name="File" value="0"/>
+                                <De-embedded name="De-embedded" value="0"/>
+                            </Data_Source>
+                            <Ports name="Ports">
+                                <To_Port name="To Port" value="2"/>
+                                <From_Port name="From Port" value="1"/>
+                            </Ports>
+                            <Style name="Style">
+                                <Color name="Color" value="#31953d"/>
+                                <Symbol name="Symbol" value="0"/>
+                                <Line_Style name="Line Style" value="1"/>
+                                <Line_Width name="Line Width" value="1"/>
+                            </Style>
+                        </curve>
+                        <curvegroup name="Group 2">
+                            <curve id="13" measurement_name="S-Parameters" measurement_id="0" plotover="0">
+                                <Axis name="Axis" value="0"/>
+                                <Format name="Format" value="0"/>
+                                <Data_Source name="Data Source">
+                                    <File name="File" value="0"/>
+                                    <De-embedded name="De-embedded" value="0"/>
+                                </Data_Source>
+                                <Ports name="Ports">
+                                    <To_Port name="To Port" value="2"/>
+                                    <From_Port name="From Port" value="2"/>
+                                </Ports>
+                                <Style name="Style">
+                                    <Color name="Color" value="#ff8533"/>
+                                    <Symbol name="Symbol" value="0"/>
+                                    <Line_Style name="Line Style" value="1"/>
+                                    <Line_Width name="Line Width" value="2"/>
+                                </Style>
+                            </curve>
+                        </curvegroup>
+                    </curves>
+                    <marker_properties>
+                        <data_marker_properties color="#004c97" weight="12" symbol="2" display_annotation="1"/>
+                        <curve_marker_properties color="#004c97" show_parameters="0" hide_label="0"/>
+                        <note_marker_properties color="#004c97"/>
+                        <delta_marker_properties color="#004c97"/>
+                        <line_marker_properties color="#004c97" weight="2" style="2" display_annotation="1"/>
+                        <line_segment_marker_properties color="#004c97" weight="2" style="2" symbol="0" symbol_size="12"/>
+                        <general_properties text_size="10" label_precision="4"/>
+                    </marker_properties>
+                    <markers>
+                        <data_markers>
+                            <data_marker id="0" curve="7" y_axis="0" color="#004c97" x="2.94" y="-20.26795554587" window_x="511" window_y="516">
+                                <label label_x="2.89797" label_y="-24.2188" label_window_x="488" label_window_y="567" show_identifier="0" use_default_text="1" use_custom_text="1">
+                                    <text>S11</text>
+                                </label>
+                            </data_marker>
+                            <data_marker id="1" curve="7" y_axis="0" color="#004c97" x="3.45" y="-17.862319813234" window_x="787" window_y="486">
+                                <label label_x="3.41979" label_y="-23.0469" label_window_x="771" label_window_y="552" show_identifier="0" use_default_text="1" use_custom_text="1">
+                                    <text>S11</text>
+                                </label>
+                            </data_marker>
+                            <data_marker id="2" curve="7" y_axis="0" color="#004c97" x="3.2" y="-20.569112341388" window_x="652" window_y="520">
+                                <label label_x="3.18009" label_y="-24.6094" label_window_x="641" label_window_y="572" show_identifier="0" use_default_text="1" use_custom_text="1">
+                                    <text>S11</text>
+                                </label>
+                            </data_marker>
+                            <data_marker id="3" curve="11" y_axis="0" color="#004c97" x="2.16" y="16.047569602624" window_x="88" window_y="52">
+                                <label label_x="2.25261" label_y="12.6563" label_window_x="138" label_window_y="95" show_identifier="0" use_default_text="1" use_custom_text="1">
+                                    <text>S21</text>
+                                </label>
+                            </data_marker>
+                            <data_marker id="4" curve="11" y_axis="0" color="#004c97" x="3.54" y="12.098547824635" window_x="836" window_y="102">
+                                <label label_x="3.43454" label_y="8.75" label_window_x="779" label_window_y="145" show_identifier="0" use_default_text="1" use_custom_text="1">
+                                    <text>S21</text>
+                                </label>
+                            </data_marker>
+                            <data_marker id="5" curve="13" y_axis="0" color="#004c97" x="2.44" y="-8.6043636081201" window_x="240" window_y="367">
+                                <label label_x="2.45544" label_y="-5.39063" label_window_x="248" label_window_y="326" show_identifier="0" use_default_text="1" use_custom_text="1">
+                                    <text>S22</text>
+                                </label>
+                            </data_marker>
+                        </data_markers>
+                        <hline_markers>
+                            <hline_marker id="0" color="#ff00ff" y_axis="0" x="2.39766" y="-16" window_x="217" window_y="462">
+                                <label label_x="2.40012" label_y="-13.6719" label_window_x="218" label_window_y="432" use_custom_text="0" use_data_text="1">
+                                    <text></text>
+                                </label>
+                            </hline_marker>
+                        </hline_markers>
+                        <vline_markers>
+                            <vline_marker id="0" color="#aa55ff" x="2.15796" y="-3.33333" window_x="87" window_y="300">
+                                <label label_x="2.21205" label_y="-3.51563" label_window_x="116" label_window_y="302" use_custom_text="0" use_data_text="1">
+                                    <text></text>
+                                </label>
+                            </vline_marker>
+                            <vline_marker id="1" color="#aa55ff" x="3.53964" y="-22.1094" window_x="836" window_y="540">
+                                <label label_x="3.60971" label_y="-22.1094" label_window_x="874" label_window_y="540" use_custom_text="0" use_data_text="1">
+                                    <text></text>
+                                </label>
+                            </vline_marker>
+                        </vline_markers>
+                    </markers>
+                    <zoom_rect valid="0" x1="1" x2="7" y1="-50" y2="20"/>
+                </plot>
+            </graph_info>
+        </Guts>
+    </Window>
+</graph_file>

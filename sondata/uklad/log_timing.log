@@ -1,0 +1,146 @@
+Run 1:  czw. maj 14 17:38:14 2026.  wroclawuniv2.1.80988.
+        Em version 19.52.2025 (64-bit Windows) on 21M6-6 local.
+
+  Project:  C:\Users\Student\Desktop\mikrofale277950\uklad.sonx.
+    Computer processor:  Intel(R) Core(TM) i7-7700 CPU @ 3.60GHz
+
+    Begin electromagnetic simulation using frequency sweep:
+      ABS Start = 1, Stop = 5 GHZ
+
+    Frequency:  1 GHZ
+      Subsectioning at 5 GHz with Eeff of 2.35.
+      Subsectioning time:  0.593 seconds.
+      De-embedding information for left box wall port(s):
+        Left SOC Electric Wall: 16.8 mm length, 315 subsections, 8 MB.
+        Left SOC Magnetic Wall: 33.6 mm length, 306 subsections, 8 MB.
+      De-embedding information for right box wall port(s):
+        Right SOC Electric Wall: 25.4 mm length, 383 subsections, 11 MB.
+        Right SOC Magnetic Wall: 50.8 mm length, 374 subsections, 12 MB.
+      De-embedding information for component COMP1:
+        Main Std: X=50.8 mm Y=34.9 mm box size, 1612 subsections, 37 MB.
+      Em license feature:  emhighperformance.
+
+      Circuit requires 4,886 subsections and 222 MB of memory.
+
+      Primary structure subsections by level and type:
+      Level 0:
+        Surface Rectangular:  4,728
+      Ground Plane:
+        Via:                  158
+
+      Process memory by type:
+        System matrix:            182 MB
+        Elemental subsections:
+          Primary structure:      6 MB
+          Left standard:          3 MB
+          Right standard:         4 MB
+          CciCOMP1 standard:      12 MB
+        Fourier transform:        11 MB
+        Waveguide mode:           3 MB
+        Adaptive band synthesis:  0 MB
+        Beowulf data:             0 MB
+        Miscellaneous:            1 MB
+        TOTAL REQUIRED MEMORY:    222 MB
+
+      Amount of RAM installed on host computer:  16 GB
+      Number of logical processors:  8
+      Matrix solver:  internal 64-bit AVX with loss.
+      Simulation mode:  local machine.
+      Threads:  using 8 thread(s), 8 core(s) available.
+
+      Waveguide mode time:  0.079 seconds.
+      Fourier transform time:  1 second.
+      Coupling time:  6 seconds.
+      Loss time:  0.126 seconds.
+      Matrix fill time:  7 seconds.
+      Matrix solve time:  2 seconds.
+      De-embedding time for left box wall:
+        SOC Electric Wall Std: 0.361 seconds.
+        SOC Magnetic Wall Std: 0.350 seconds.
+        Total:                 0.711 seconds.
+      De-embedding time for right box wall:
+        SOC Electric Wall Std: 0.596 seconds.
+        SOC Magnetic Wall Std: 0.566 seconds.
+        Total:                 1 second.
+      De-embedding time for component COMP1:
+        Total: 5 seconds.
+      Frequency completed czw. maj 14 17:38:35 2026.
+      Total time per frequency:  20 seconds.
+
+    Frequency:  5 GHZ
+      Waveguide mode time:  0.077 seconds.
+      Fourier transform time:  1 second.
+      Coupling time:  6 seconds.
+      Loss time:  0.133 seconds.
+      Matrix fill time:  7 seconds.
+      Matrix solve time:  2 seconds.
+      Frequency completed czw. maj 14 17:38:52 2026.
+      Total time per frequency:  17 seconds.
+      ABS: Energy conservation for port 1 at 4.68 GHz.
+      ABS: Time = 0.288 seconds.
+
+    Frequency:  4.68 GHZ
+      Waveguide mode time:  0.070 seconds.
+      Fourier transform time:  1 second.
+      Coupling time:  6 seconds.
+      Loss time:  0.126 seconds.
+      Matrix fill time:  7 seconds.
+      Matrix solve time:  2 seconds.
+      Frequency completed czw. maj 14 17:39:10 2026.
+      Total time per frequency:  17 seconds.
+      ABS: Energy conservation for port 1 at 3.68 GHz.
+      ABS: Time = 0.351 seconds.
+
+    Frequency:  3.68 GHZ
+      Waveguide mode time:  0.070 seconds.
+      Fourier transform time:  1 second.
+      Coupling time:  6 seconds.
+      Loss time:  0.129 seconds.
+      Matrix fill time:  7 seconds.
+      Matrix solve time:  2 seconds.
+      Frequency completed czw. maj 14 17:39:27 2026.
+      Total time per frequency:  17 seconds.
+      ABS: SNR = 52.0745 dB (99.9997 dB Goal) for S2_4 at 2 GHz.
+      ABS: Time = 0.583 seconds.
+
+    Frequency:  2 GHZ
+      Waveguide mode time:  0.066 seconds.
+      Fourier transform time:  1 second.
+      Coupling time:  6 seconds.
+      Loss time:  0.118 seconds.
+      Matrix fill time:  7 seconds.
+      Matrix solve time:  2 seconds.
+      Frequency completed czw. maj 14 17:39:45 2026.
+      Total time per frequency:  18 seconds.
+      ABS: Energy conservation for port 3 at 1.24 GHz.
+      ABS: Time = 0.850 seconds.
+
+    Frequency:  1.24 GHZ
+      Waveguide mode time:  0.074 seconds.
+      Fourier transform time:  1 second.
+      Coupling time:  6 seconds.
+      Loss time:  0.126 seconds.
+      Matrix fill time:  7 seconds.
+      Matrix solve time:  2 seconds.
+      Frequency completed czw. maj 14 17:40:03 2026.
+      Total time per frequency:  18 seconds.
+      ABS: SNR = 96.6044 dB (118.746 dB Goal) for S5_5 at 2.86 GHz.
+      ABS: Time = 1 second.
+
+    Frequency:  2.86 GHZ
+      Waveguide mode time:  0.077 seconds.
+      Fourier transform time:  1 second.
+      Coupling time:  6 seconds.
+      Loss time:  0.132 seconds.
+      Matrix fill time:  7 seconds.
+      Matrix solve time:  2 seconds.
+      Frequency completed czw. maj 14 17:40:22 2026.
+      Total time per frequency:  18 seconds.
+      ABS: SNR = 118.884 dB (118.746 dB Goal) for S5_5 at 1.56 GHz.
+      ABS: Time = 1 second.
+
+    Post-Analysis information for em run 1:
+      Peak memory usage:  294 MB.
+      Total time for 7 frequencies:  2 minutes 9 seconds.
+
+Em simulation completed czw. maj 14 17:40:24 2026.

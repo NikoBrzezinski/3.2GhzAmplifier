@@ -1,0 +1,19 @@
+Run 1:  wt. maj 19 09:51:44 2026.  wroclawuniv2.1.80988.
+        Em version 19.52.2025 (64-bit Windows) on 21M6-6 local.
+
+  Project:  C:\Users\Student\Desktop\mikrofale277950\uklad2.sonx.
+
+    Pre-Analysis:
+
+      Sonnet Error:
+      Illegal component configuration.
+      Component COMP1 has misaligned ports:
+        Pin 1 on metal level 0 at x=36.1, y=22.05 mm.
+        Pin 0 on metal level 0 at x=36.3, y=28.05 mm.
+      Sonnet: metal level 0; x=36.65, y=24.1125 mm.
+
+
+    Post-Analysis:
+      Em errors detected: 1    Em warnings detected: 0.
+
+Analysis failed due to error wt. maj 19 09:51:44 2026.
